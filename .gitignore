@@ -5,3 +5,15 @@ coverage/
 *.log
 .env
 .env.*
+
+# Артефакти симуляції й синтезу VHDL
+*.cf
+*.vcd
+*.ghw
+*.gtkw
+*.json
+*.asc
+*.bin
+*.blif
+*.o
+*.exe
